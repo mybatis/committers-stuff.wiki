@@ -27,7 +27,10 @@ To avoid copyright problems make sure that all artifacts hold this header:
  *    limitations under the License.
  */
 ```
-You can add an `@autor` javadoc tag with your name if you want.
+
+In case you are merging contributed code make sure that the header is present on all artifacts. If if is not, ask the author to add them before merging the code. Do not accept any contribution without the ASL.
+
+Using the `@autor` javadoc tag is OK.
 
 ## Branches and Tags
 
