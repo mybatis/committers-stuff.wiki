@@ -1,5 +1,3 @@
-# MyBatis Development Process
-
 This page describes the development workflow for MyBatis projects. 
 
 ## Branches and Tags
