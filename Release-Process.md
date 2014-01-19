@@ -6,7 +6,7 @@ This page will guide the development team with setting up their environment to p
 
 ### Get authorization to Sonatype
 
-To release artifacts you need a Sonatype account with rights. If you do not have one, ask for it in the developers mail list.
+To release artifacts you need a Sonatype account with rights. If you do not have one, ask for it in the dev list.
 
 ### Configure your GPG keys
 
@@ -16,7 +16,7 @@ The artifacts that are deployed to the central maven repositories need to be sig
  - Execute gpg --list-sigs "your name" && gpg --armor --export "your name" and register your public key at http://pgp.mit.edu/.
  - Add or update your key at https://github.com/mybatis/committers-stuff/blob/master/KEYS
 
-### Configuring Maven
+### Configure Maven
 
 Deployments, tags and site are handled by Maven.
 
@@ -29,20 +29,20 @@ Deployments, tags and site are handled by Maven.
     <servers>
         <server>
             <id>sonatype-nexus-snapshots</id>
-            <username>user</username>
-            <password>password</password>
+            <username>[your user]</username>
+            <password>[your password]</password>
         </server>
 
         <server>
             <id>sonatype-nexus-staging</id>
-            <username>user</username>
-            <password>password</password>
+            <username>[your user]</username>
+            <password>[your password]</password>
         </server>
     </servers>
 </settings>
 ```
 
-### Configuring Github
+### Configure Github
 
 - Generate SHH keys for Github and add them to Github following this [Guide] (https://help.github.com/articles/generating-ssh-keys)
 
@@ -51,7 +51,6 @@ Deployments, tags and site are handled by Maven.
 <?xml version="1.0" encoding="UTF-8"?>
 <settings>
     <servers>
-         <!-- GitHub -->
         <server>
              <id>github</id>
              <username>git</username>
@@ -97,7 +96,7 @@ When creating a new subproject, make sure following resources are present at sam
 
 ### Call a Vote
 
-Notify your intention to release a module by sending a mail to the dev list. Let other devs at least three days to check the code and reply. You can go on with the release if nobody has been negative.
+Notify your intention to release a module by sending a mail to the dev list. Let other devs at least three days to check the code and reply. You can go on with the release if nobody has been negative to it.
 
 ### Staging the Release
 
@@ -116,10 +115,16 @@ and type the gpg passphrase when prompted. You can also pass your gpg password b
 
 Now you can checkout the new release or just use the one left over from the release in target/checkout) to make sure that everything is right.
 
-### Promoting the relase
+### Promote the relase
 
 - Log into https://nexus.codehaus.org/
 - Go to Stating repositories and type mybatis in the search textbox. You should see your staging repo.
 - Check the artifacts are OK.
 - Close the repo.
 - Release the repo.
+
+### Announce the release
+
+- Go www.blogger.com
+- Enter a new blog entry annoucing the new version. 
+- Add your release notes and at least a link to the Github corresponding milestone.
