@@ -1,5 +1,34 @@
 This page describes the development workflow for MyBatis projects. 
 
+## Code Conventions
+
+### Code style
+
+Style is free. Each project may use it own style. So when adding code to a project, follow its style to keep the coding style consistent.
+
+### Code headers
+
+To avoid copyright problems make sure that all artifacts hold this header:
+
+```
+/*
+ *    Copyright [year] the original author or authors.
+ *
+ *    Licensed under the Apache License, Version 2.0 (the "License");
+ *    you may not use this file except in compliance with the License.
+ *    You may obtain a copy of the License at
+ *
+ *       http://www.apache.org/licenses/LICENSE-2.0
+ *
+ *    Unless required by applicable law or agreed to in writing, software
+ *    distributed under the License is distributed on an "AS IS" BASIS,
+ *    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ *    See the License for the specific language governing permissions and
+ *    limitations under the License.
+ */
+```
+You can add an `@autor` javadoc tag with your name if you want.
+
 ## Branches and Tags
 
 The general guideline is to reduce branching and merging as mush as possible. Usually you just have to checkout master, add your changes there and pull them back.
@@ -20,11 +49,15 @@ There is not such thing so far. Only last vesion is maintained.
 
 If you want to code an experiment or draft a new feature for discussion, fork the repo to your personal Github account and perform the changes there. Merge them back to the official repo by sending a Pull Request.
 
-## Issues 
+## Tracking changes
+
+### Issues
 
 Use the GitHub Issues to track both bugs and feature requests. Even if the change comes from yourself and not from an end user, open an issue, and describe the change there.
 
-When you commit a change, link it to its issue by adding the issue #number to the commit. Note that Github lets you close issues directly from the comment by adding comments like Fixes #issue, Closes #issue. See the details at https://github.com/blog/831-issues-2-0-the-next-generation.
+When changing code, add a comment to point to the issue that exaplains the change.
+
+When committing a change, link it to its issue by adding the issue #number to the commit. Note that Github lets you close issues directly from the comment by adding comments like Fixes #issue, Closes #issue, etc. See the details at https://github.com/blog/831-issues-2-0-the-next-generation.
 
 ### Milestones
 
