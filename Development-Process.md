@@ -32,6 +32,10 @@ In case you are merging contributed code make sure that the header is present on
 
 Using the `@autor` javadoc tag is OK.
 
+## Versioning
+
+We follow the OSGi or Maven version semantics: mayor.minor.micro.qualifier.
+
 ## Branches and Tags
 
 The general guideline is to reduce branching and merging as mush as possible. Usually you just have to checkout master, add your changes there and pull them back.
