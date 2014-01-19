@@ -46,7 +46,7 @@ Deployments, tags and site are handled by Maven.
 
 - Generate SHH keys for Github and add them to Github following this [Guide] (https://help.github.com/articles/generating-ssh-keys)
 
-- Add the following server to your Maven settings.xml` file.
+- Add the following server to your Maven settings.xml file.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <settings>
