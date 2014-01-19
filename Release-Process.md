@@ -102,11 +102,11 @@ Notify your intention to release a module by sending a mail to the dev list. Let
 
 The release plugin for maven is already configured in the MyBatis parent pom file so all you need to do is execute the following two steps to complete the release.  The first step will create the release tag and update the pom with the correct release and snapshot versions.  The second step will sign and deploy the artifacts to the Sonatype open source repository.  This repository is synced every hour to the central Maven repositories.  If you don't supply the optional gpg.passphrase then you will be prompted for it.
 
- * Prepare the release
+ * Change pom versions and tag
 ``` 
 mvn release:prepare
 ```
- * Perform
+ * Upload the artifacts
 ``` 
 mvn release:perform
 ```
