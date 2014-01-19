@@ -4,7 +4,7 @@ This page describes the development workflow for MyBatis projects.
 
 ### Code style
 
-Style is free. Each project may use it own style. So when adding code to a project, follow its style to keep the coding style consistent.
+Style is free. Each project may use its own style. So when adding code to a project, follow its style to keep the style consistent.
 
 ### Code headers
 
