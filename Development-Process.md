@@ -16,6 +16,10 @@ Once master contains all the required changes for the next release a version is 
 
 There is not such thing so far. Only last vesion is maintained.
 
+### Experimental branches or long lasting changes
+
+If you want to code an experiment or draft a new feature for discussion, fork the repo to your personal Github account and perform the changes there. Merge them back to the official repo by sending a Pull Request.
+
 ## Issues 
 
 Use the GitHub Issues to track both bugs and feature requests. Even if the change comes from yourself and not from an end user, open an issue, and describe the change there.
