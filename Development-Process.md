@@ -34,7 +34,7 @@ Using the `@autor` javadoc tag is OK.
 
 ## Versioning
 
-We follow the OSGi or Maven version semantics: mayor.minor.micro.qualifier.
+Have a look at http://semver.org/spec/v2.0.0.html
 
 ## Branches and Tags
 
