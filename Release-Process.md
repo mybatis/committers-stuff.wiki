@@ -4,7 +4,12 @@ This page will guide the development team with setting up their environment to p
 
 ### Get authorization to Sonatype
 
-To release artifacts you need a Sonatype account with rights. If you do not have one, ask for it in the dev list.
+To release artifacts you need a Sonatype account with rights. 
+
+- Notify your intentions in the dev-list in advance
+- Go to SonaType's Jira https://issues.sonatype.org/
+- Get a new account if you do not have one
+- Then open an issue asking for access like this one https://issues.sonatype.org/browse/OSSRH-8453
 
 ### Configure your GPG keys
 
@@ -131,4 +136,3 @@ Now you can checkout the new release or just use the one left over from the rele
 - Go www.blogger.com
 - Enter a new blog entry annoucing the new version. 
 - Add your release notes and at least a link to the Github corresponding milestone.
-
