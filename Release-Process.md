@@ -120,7 +120,7 @@ Now you can checkout the new release or just use the one left over from the rele
 
 ### Promote the relase
 
-- Log into https://nexus.codehaus.org/
+- Log into https://oss.sonatype.org/
 - Go to Stating repositories and type mybatis in the search textbox. You should see your staging repo.
 - Check the artifacts are OK.
 - Close the repo.
