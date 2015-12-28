@@ -31,13 +31,7 @@ Deployments, tags and site are handled by Maven.
 <settings>
     <servers>
         <server>
-            <id>sonatype-nexus-snapshots</id>
-            <username>[your user]</username>
-            <password>[your password]</password>
-        </server>
-
-        <server>
-            <id>sonatype-nexus-staging</id>
+            <id>ossrh</id>
             <username>[your user]</username>
             <password>[your password]</password>
         </server>
