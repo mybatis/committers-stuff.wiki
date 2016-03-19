@@ -46,7 +46,7 @@ You need to add the following files to your repo. Get them from any other repo a
 
 ## Travis integration
 
-Once you have the repo, go to travis-ci and enable te CI for it.
+Once you have the repo, go to https://travis-ci.org/profile/mybatis and enable the travis-ci plugin for the repo.
 
 The scripts inside the travis folder need your credentials to run. So you need to add your encrypted credentials to .travis.yaml file. For that use these commands:
 
