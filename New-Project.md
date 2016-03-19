@@ -78,3 +78,5 @@ In that page end users can find:
 - The link to the docs.
 
 So go to Blogger, edit the products page and add your project to the list.
+
+Given you already are in Blogger you may want to add an entry announcing that you will start a new project. Maybe there are other interested in the project that may want to contribute!
