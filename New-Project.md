@@ -53,11 +53,28 @@ The scripts inside the travis folder need your credentials to run. So you need t
 ```
 travis encrypt CI_DEPLOY_USERNAME=[sonatype username] --add env.global
 travis encrypt CI_DEPLOY_PASSWORD=[sonatype password] --add env.global
-travis encrypt CI_SITE_PASSWORD=[github password] --add env.global
 ```
 
-## Announcing
+This will add a block like this to .travis.yaml file:
+
+```
+env:
+  global:
+    - secure: "jWLfOryabB89R5v7nD3V/8ke6+B26UW8E5wjwKj7dDhjfmGUg+KbOShqWrq4\nEAnyE4GltwDLxKErZ5aAPWcT47C3GJYocKtmTcec2sblqMdVVUd3udylrM1d\n66Yb0XZoqri9JJ9pb8ObDp5XRV+ZQ5xP0w1gboNY6SynJg/1FKk="
+    - secure: "UV14rAITDqou5jObPInlIS3IYdf45LihGal9/+C4TLyhXLaVktbT/arFAAIF\ndpv9OM+YgeA7ZeRZLJ8vbgipO+rxizPNL1DqK1rp9s5B2F2y9+ir47nTwayL\n0RN7TgdswjzZZKOukWF2CVK1hjk+n8iFkCrorU22trmXlHc0aoE="
+```
+
+BTW, in case your travis has more than two entries, remove them and run the commands again. Otherwise you may have wrong previous values in your file.
+
+Note that travis creates a new key pair for each repo and credentials are encrypted with the public part of that key. That means that you cannot copy the encrypted block from one repo to another. 
+
+## Listing the new product.
 
 Project "portfolio" is listed here http://blog.mybatis.org/p/products.html
+
+In that page end users can find:
+- The project description
+- The link to download it (in case the artifact is placed in Github's releases)
+- The link to the docs.
 
 So go to Blogger, edit the products page and add your project to the list.
