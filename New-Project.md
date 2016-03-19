@@ -28,7 +28,7 @@ Please add a site to the project. This site will be published to Github's gh-pag
 
 There is no need to create more than one languaje, so use your native languaje or the one you like more. As you may guess, english will probably have more readers.
 
-## Legal Stuff
+## Legal & Technical Stuff
 
 You need to add the following files to your repo. Get them from any other repo and just drop them in your repo's parent folder.
 
