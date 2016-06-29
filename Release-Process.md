@@ -63,8 +63,8 @@ If you are using gpg2, then add this profile to your Maven settings.xml file:
 <settings>
     <servers>
         <server>
-             <id>github</id>
-             <username>git</username>
+             <id>gh-pages</id>
+             <username>[your github id]</username>
         </server>
     </servers>
 </settings>
