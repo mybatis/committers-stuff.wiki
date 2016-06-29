@@ -15,7 +15,7 @@ To release artifacts you need a Sonatype account with rights.
 
 The artifacts that are deployed to the central maven repositories need to be signed.  To do this you will need to have a public and private keypair. There is a very good [http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/ guide] that will walk you though this.
 
- - Download and install GPG. Verify that gpg is working executing gpg --version
+ - Download and install GPG. GPG2 works as well - just change your maven settings as shown below.  Verify that gpg is working executing gpg --version
  - Execute gpg --list-sigs "your name" && gpg --armor --export "your name" and register your public key at http://pgp.mit.edu/.
  - Add or update your key at https://github.com/mybatis/committers-stuff/blob/master/KEYS
 
