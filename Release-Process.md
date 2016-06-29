@@ -39,6 +39,20 @@ Deployments, tags and site are handled by Maven.
 </settings>
 ```
 
+If you are using gpg2, then add this profile to your Maven settings.xml file:
+
+```xml
+<profile>
+  <id>gpg</id>
+  <activation>
+    <activeByDefault>true</activeByDefault>
+  </activation>
+  <properties>
+    <gpg.executable>gpg2</gpg.executable>
+  </properties>
+</profile>
+```
+
 ### Configure Github
 
 - Generate SHH keys for Github and add them to Github following this [Guide] (https://help.github.com/articles/generating-ssh-keys)
