@@ -31,43 +31,28 @@ There is no need to create more than one language, so use your native language o
 
 ## Legal & Technical Stuff
 
-You need to add the following files to your repo. Get them from any other repo and just drop them in your repo's parent folder.
+You need to add the following files to your repo. Get them from any mybatis-parent repo and just drop them in your repo's parent folder.
 
 | File Name  | Description |
 | ------------- | ------------- |
-| LICENSE  | Project license (*)  |
-| NOTICE  | Atribution notices (section 4 of the ASL)  |
-| license.txt | Header license that will be added to all files by maven |
+| .github folder | Github Action workflows (may have some differences) |
+| .mvn folder | Maven settings for building |
 | .gitignore | Up to you |
 | .gitatttributes | with text=auto so EOL are normalized |
-| .travis.yaml | travis config file |
-| travis folder | travis scripts to deploy snapshots |
+| format.xml | Enables auto formatting on project |
+| LICENSE  | Project license (*)  |
+| LICENSE_HEADER | Header license that will be added to all files by maven |
+| mvnw | maven wrapper *nix file |
+| mvnw.cmd | maven wrapper windows file |
+| NOTICE  | Atribution notices (section 4 of the ASL)  |
+| renovate.json | renovate configuration for library updates |
+
 
 (*) As stated in the contributions wiki page, code must follow the ASL 2.0 license.
 
-## Travis integration
+## GHA Integration
 
-Once you have the repo, go to https://travis-ci.org/profile/mybatis and enable the travis-ci plugin for the repo.
-
-The scripts inside the travis folder need your credentials to run. So you need to add your encrypted credentials to .travis.yaml file. For that use these commands:
-
-```
-travis encrypt CI_DEPLOY_USERNAME=[sonatype username] --add env.global
-travis encrypt CI_DEPLOY_PASSWORD=[sonatype password] --add env.global
-```
-
-This will add a block like this to .travis.yaml file:
-
-```
-env:
-  global:
-    - secure: "jWLfOryabB89R5v7nD3V/8ke6+B26UW8E5wjwKj7dDhjfmGUg+KbOShqWrq4\nEAnyE4GltwDLxKErZ5aAPWcT47C3GJYocKtmTcec2sblqMdVVUd3udylrM1d\n66Yb0XZoqri9JJ9pb8ObDp5XRV+ZQ5xP0w1gboNY6SynJg/1FKk="
-    - secure: "UV14rAITDqou5jObPInlIS3IYdf45LihGal9/+C4TLyhXLaVktbT/arFAAIF\ndpv9OM+YgeA7ZeRZLJ8vbgipO+rxizPNL1DqK1rp9s5B2F2y9+ir47nTwayL\n0RN7TgdswjzZZKOukWF2CVK1hjk+n8iFkCrorU22trmXlHc0aoE="
-```
-
-BTW, in case your .travis.yaml file has more than two entries, remove them and run the commands again. Otherwise you may have wrong previous values in your file.
-
-Note that travis creates a new key pair for each repo and credentials are encrypted with the public part of that key. That means that you cannot copy the encrypted block from one repo to another. 
+Follow existing projects to make sure same keys setup for usage.  This may vary per project, use mybatis-parent as a guideline
 
 ## Listing the new product.
 
